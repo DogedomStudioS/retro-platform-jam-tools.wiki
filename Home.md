@@ -28,6 +28,7 @@
 * 8bitworkshop (https://8bitworkshop.com/) - Provides an online, interactive assembler and a number of books to build games for the NES, Atari 2600, ColecoVision, and more.
 * Multi-Platform Arcade Game Designer (https://jonathan-cauldwell.itch.io/multi-platform-arcade-game-designer) - Tool to create games for various 8-bit computers including the ZX Spectrum, MSX, Amstrad CPC, and more.
 * CROSS-LIB (https://github.com/Fabrizio-Caruso/CROSS-LIB) - C libraries for games with character graphics. Can target around 200 different 8-bit computer systems.
+* DAAD Adventure Writer (https://github.com/daad-adventure-writer/daad) - Adventure game editor for various 8- and 16-Bit machines with graphics support.
 
 
 # Compilers
