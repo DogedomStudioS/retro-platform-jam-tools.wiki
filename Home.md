@@ -8,6 +8,7 @@
 * Retro Puzzle Maker (https://puzzle.nes.science/home) - Tool to create simple puzzle games for the NES.
 * NESmaker (https://www.thenew8bitheroes.com/) - Commercial ($36) set of tools to build NES games with or without code.
 * GBStudio (https://www.gbstudio.dev/) - Drag-and-drop game development environment for Game Boy and Game Boy Color.
+* HuC (https://github.com/uli/huc) - Toolkit for PC Engine development in C.
 
 ## 8-Bit Computers
 * C64 Studio (https://github.com/GeorgRottensteiner/C64Studio/) - IDE that helps developers build for the Commodore 64 in BASIC or Assembly Language.
